@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>喀什红色记忆 · 线上研学导览</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container" id="appContainer">
+
+        <div class="page-panel cover-page active" id="pageCover" data-page="cover">
+            <img src="img/cover-bg.jpg" class="page-bg-img">
+            <div class="mountains-wrapper">
+                <img src="img/mountains.png" alt="喀什山脉" class="mountains-img">
+                <div class="mountains-gradient"></div>
+            </div>
+
+            <h1 class="cover-title">喀什红色记忆</h1>
+            <p class="cover-subtitle">线上研学导览</p>
+
+            <div class="ribbon-wrapper-s">
+                <svg class="ribbon-svg-s" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+                    <path class="ribbon-path-s"
+                          d="M 30 160 C 180 160, 180 40, 300 40 C 420 40, 420 160, 570 160"
+                          fill="none"
+                          stroke="#c7363a"
+                          stroke-width="6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+
+                    <path class="ribbon-shadow-s"
+                          d="M 30 160 C 180 160, 180 40, 300 40 C 420 40, 420 160, 570 160"
+                          fill="none"
+                          stroke="#9b2c2f"
+                          stroke-width="10"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          opacity="0.3"
+                          filter="blur(4px)"/>
+
+                    <g class="ribbon-dot-group" transform="translate(30, 160)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land1.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(80, 137)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land2.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(135, 103)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land3.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(195, 67)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land4.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(260, 43)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land5.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(340, 43)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land6.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(405, 67)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land7.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(465, 103)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land8.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(520, 137)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land9.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                    <g class="ribbon-dot-group" transform="translate(570, 160)">
+                        <circle cx="0" cy="0" r="16" fill="#fef5e7" stroke="#c7363a" stroke-width="3"/>
+                        <image href="img/landmark/land10.png" x="-12" y="-12" width="24" height="24"/>
+                    </g>
+                </svg>
+            </div>
+
+            <p class="cover-bottom-text">从东汉到新时代，十个站点，两千年边疆史。</p>
+            <p class="cover-subtitle" style="font-size:0.9rem; margin-top:-10px;">走完这条线，就读懂了喀什的红色脊梁。</p>
+            <button class="btn-cover" id="btnStartJourney" onclick="navigateTo('map')">开始旅程</button>
+        </div>
+
+        <div class="page-panel map-page" id="pageMap" data-page="map">
+            <img src="img/map-bg.jpg" class="page-bg-img">
+
+            <h2 class="section-title">喀什红色研学线</h2>
+            <div class="map-viewport">
+                <button class="map-nav-btn map-nav-left" onclick="slideMap(-1)" id="btnMapLeft">◀</button>
+                <div class="map-container" id="mapContainer">
+                    <div class="map-page-area" id="mapPage1">
+                        <img src="img/map1.png" class="map-bg-img">
+                        <svg class="map-svg" viewBox="0 0 560 355">
+                            <g class="map-station-group" data-station="0" onclick="openStationDetail(0)" transform="translate(84,163)">
+                                <circle class="map-station-circle" cx="12" cy="10" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle0"/>
+                                <text x="12" y="15" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">①</text>
+                            </g>
+                            <g class="map-station-group" data-station="1" onclick="openStationDetail(1)" transform="translate(282,90)">
+                                <circle class="map-station-circle" cx="20" cy="10" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle1"/>
+                                <text x="20" y="15" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">②</text>
+                            </g>
+                            <g class="map-station-group" data-station="2" onclick="openStationDetail(2)" transform="translate(455,165)">
+                                <circle class="map-station-circle" cx="28" cy="15" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle2"/>
+                                <text x="28" y="20" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">③</text>
+                            </g>
+                            <g class="map-station-group" data-station="3" onclick="openStationDetail(3)" transform="translate(398,352)">
+                                <circle class="map-station-circle" cx="20" cy="12" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle3"/>
+                                <text x="20" y="17" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">④</text>
+                            </g>
+                            <g class="map-station-group" data-station="4" onclick="openStationDetail(4)" transform="translate(150,340)">
+                                <circle class="map-station-circle" cx="20" cy="10" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle4"/>
+                                <text x="20" y="15" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑤</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="map-page-area" id="mapPage2" style="display:none;">
+                        <img src="img/map2.jpg" class="map-bg-img">
+                        <svg class="map-svg" viewBox="0 0 560 355">
+                            <g class="map-station-group" data-station="5" onclick="openStationDetail(5)" transform="translate(77,143)">
+                                <circle class="map-station-circle" cx="20" cy="12" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle5"/>
+                                <text x="20" y="17" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑥</text>
+                            </g>
+                            <g class="map-station-group" data-station="6" onclick="openStationDetail(6)" transform="translate(455,160)">
+                                <circle class="map-station-circle" cx="28" cy="15" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle6"/>
+                                <text x="28" y="20" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑦</text>
+                            </g>
+                            <g class="map-station-group" data-station="7" onclick="openStationDetail(7)" transform="translate(285,68)">
+                                <circle class="map-station-circle" cx="20" cy="12" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle7"/>
+                                <text x="20" y="17" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑧</text>
+                            </g>
+                            <g class="map-station-group" data-station="8" onclick="openStationDetail(8)" transform="translate(400,352)">
+                                <circle class="map-station-circle" cx="20" cy="10" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle8"/>
+                                <text x="20" y="15" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑨</text>
+                            </g>
+                            <g class="map-station-group" data-station="9" onclick="openStationDetail(9)" transform="translate(145,335)">
+                                <circle class="map-station-circle" cx="20" cy="12" r="18" fill="#fef5e7" stroke="#c5b8a8" stroke-width="3" id="mapCircle9"/>
+                                <text x="20" y="17" text-anchor="middle" font-size="12" fill="#c7363a" font-weight="bold">⑩</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <button class="map-nav-btn map-nav-right" onclick="slideMap(1)" id="btnMapRight">▶</button>
+            </div>
+
+            <br />
+            <div class="map-intro">
+                两千年前，班超从这里走过。<br>
+                七十年前，兵团战士在这里挖下第一座地窝子。<br>
+                后来，有人倒下，长眠在疏勒的土地上。<br>
+                再后来，所有的故事被装进百年喀什馆。
+            </div>
+            <br />
+            <p class="hint-text" id="hintText">点亮全部获得纪念证书 ✨</p>
+            <br />
+            <button class="btn-map" id="btnGoCertificate" style="display:none;" onclick="navigateTo('complete')">🎖 查看纪念证书</button>
+        </div>
+
+        <div class="page-panel detail-page" id="pageDetail" data-page="detail">
+            <img src="img/detail-bg.jpg" class="page-bg-img">
+
+            <button class="btn-outline-red" style="align-self:flex-start;margin-bottom:0;" onclick="navigateTo('map')">← 返回总览</button>
+
+            <div class="detail-header">
+                <h2 class="detail-station-name" id="detailName"></h2>
+                <span class="detail-keyword" id="detailKeyword"></span>
+            </div>
+
+            <div class="detail-illustration" id="detailIllustration"></div>
+            <div class="detail-story" id="detailStory"></div>
+            <img id="detailPhotoImg" src="" alt="历史照片" class="detail-photo" style="display:none;">
+
+            <div class="audio-section">
+                <button class="audio-btn" id="btnPlayAudio" onclick="playAudio()"></button>
+                <button class="audio-btn" id="btnRecord" onclick="toggleRecording()">🎤 录下你的声音</button>
+            </div>
+
+            <div class="record-status" id="recordStatus"></div>
+
+            <div class="record-playback" id="recordPlayback" style="display:none;">
+                <audio id="recordAudio" controls></audio>
+                <button class="btn-outline-red" style="font-size:0.8rem;padding:6px 16px;margin-top:6px;" onclick="deleteRecording()">删除录音</button>
+            </div>
+
+            <div class="interaction-guide" id="interactionGuide"></div>
+
+            <div class="detail-actions">
+                <button class="btn-detail" id="btnLightUp" onclick="lightUpStation()"></button>
+            </div>
+
+            <div class="comment-section" id="commentSection">
+                <h4>💬 写下你的感受</h4>
+                <div class="comment-input-row">
+                    <textarea id="commentInput" maxlength="120" rows="1"></textarea>
+                    <button class="btn-detail" style="padding:10px 18px;" onclick="submitComment()">发布</button>
+                </div>
+                <ul class="comment-list" id="commentList"></ul>
+            </div>
+        </div>
+
+        <div class="page-panel complete-page" id="pageComplete" data-page="complete">
+            <img src="img/complete-bg.jpg" class="page-bg-img">
+            <h2 class="complete-title">🎉 恭喜完成！</h2>
+            <div class="certificate" id="certificateArea">
+                <img src="img/cert-bg.jpg" alt="证书背景" class="cert-bg-img">
+                <span class="cert-badge-text">纪念证书</span>
+                <p class="cert-title-text">兹证明</p>
+                <input type="text" class="cert-name-input" id="certNameInput" value="研学参与者" onblur="confirmCertName()" onkeydown="if(event.key==='Enter')confirmCertName()" maxlength="20">
+                <p class="cert-body">完成<strong>喀什红色研学线</strong>全部四站<br>特此纪念</p>
+                <p class="cert-date" id="certDate"></p>
+                <img src="img/stamp.png" alt="盖章" class="cert-stamp-img">
+            </div>
+            <div class="complete-actions">
+                <button class="btn-cover" style="font-size:1rem;padding:12px 28px;" onclick="savePoster()">📥 保存海报</button>
+                <button class="btn-map" style="font-size:1rem;" onclick="shareCertificate()">💬 分享朋友圈</button>
+            </div>
+            <div class="complete-footer">
+                十个站，你用了两天走完。<br>
+                喀什用了两千年，才把戍边的血、抗日的火、知青的青春、老城的新生，全装进这一百年。<br>
+                保存这张证书，发个朋友圈——<br>
+                让更多人知道，祖国最西端这片土地有多重。
+            </div>
+            <button class="btn-outline-red" style="margin-top:8px;" onclick="navigateTo('map')">🗺 回到线路总览</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-dialog">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div class="modal-star">
+                <svg viewBox="0 0 24 24"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg>
+            </div>
+            <p class="modal-title">打卡成功！</p>
+            <p class="modal-subtitle" id="modalStationName">这站已点亮</p>
+            <p class="modal-remaining" id="modalRemaining">你还差 <strong>3</strong> 站集齐整条线</p>
+            <button class="btn-cover" id="btnContinue" onclick="continueJourney()">继续下一站 →</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toastEl"></div>
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
